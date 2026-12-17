@@ -1,0 +1,16 @@
+Reel Autopilot
+Copyright (c) 2026 Ofek (GitHub: grloper). All rights reserved.
+
+This software and everything that belongs to it, including its compiled files, interface,
+documentation and design, is the proprietary property of the copyright holder. It is not
+open source.
+
+No license is granted to copy, modify, distribute, sublicense, sell, publish, reverse
+engineer, decompile or create derivative works of this software, in whole or in part,
+except under a separate written agreement signed by the copyright holder. Use of the
+installed program is subject to the terms of use that are installed with it.
+
+Third-party components bundled in the installer (for example FFmpeg, whisper.cpp and the
+Rubik font) remain under their own licenses; their notices are installed with the program.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
