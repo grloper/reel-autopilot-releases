@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="56" viewBox="0 0 230 56" role="img" aria-label="See what it does">
+<rect x="1.5" y="1.5" width="227" height="53" rx="11" fill="#e6f5c8" stroke="#00463c" stroke-width="2"/>
+<text x="28" y="35" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#00463c">See what it does</text>
+<path d="M196 22l6 6-6 6" stroke="#00463c" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
