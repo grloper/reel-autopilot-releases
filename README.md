@@ -10,8 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/grloper/reel-autopilot-releases/releases/latest"><img src="https://img.shields.io/github/v/release/grloper/reel-autopilot-releases?label=latest%20version&color=00463c&style=flat-square" alt="Latest version"></a>
-  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-00463c?style=flat-square" alt="Windows 10 and 11, 64-bit">
-  <img src="https://img.shields.io/badge/runs-on%20your%20computer-00463c?style=flat-square" alt="Runs on your computer">
 </p>
 
 <p align="center">
