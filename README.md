@@ -51,6 +51,7 @@ Reel Autopilot reads the videos, comments and audience of your accounts and tell
 - **Full history.** Who prepared, who approved, what went out and when.
 - **Local only.** No cloud and no server: the program runs on your computer and opens in your browser. Passwords and keys stay there too.
 - **Four networks.** Instagram, Facebook, YouTube and TikTok, from the CSV each network exports, or by connecting the account.
+- **Updates itself.** Fixes and new features arrive on their own: the program checks every 6 hours, downloads the new version, checks it against the SHA-256 GitHub publishes, and installs it at the next start or at night. Your data, connected accounts and passwords stay as they are.
 
 ## Install
 
@@ -59,13 +60,13 @@ Reel Autopilot reads the videos, comments and audience of your accounts and tell
 3. Open **Reel Autopilot** from the desktop. Your browser opens a short setup page: team name, your name, email and a password of at least 12 characters. The first person creates the organization and invites the team.
 4. Keep the small black window open while you work. Closing it stops the program.
 
-No password, or forgot it? Start menu > Reel Autopilot > **Reset password**.
+No password, or forgot it? Click **Forgot password** on the sign-in page, on the computer where the program runs. (Start menu > Reel Autopilot > **Reset password** works too.)
 
 To check the file, compare its SHA-256 with the one in the [release notes](https://github.com/grloper/reel-autopilot-releases/releases/latest).
 
 ## Update or remove
 
-- **Update:** download the newest installer and run it over the old one. Your data stays where it was, in `%LOCALAPPDATA%\ReelAutopilot`.
+- **Update:** nothing to do from version 0.6.4 on: the program updates itself (Settings > **Updates**: check now, update now, or turn installing by itself off). Older versions: download the newest installer and run it over the old one. Your data stays where it was, in `%LOCALAPPDATA%\ReelAutopilot`.
 - **Remove:** Start menu > Reel Autopilot > **Uninstall Reel Autopilot**. Your data and keys stay, so a later install picks up where you left off.
 - **Hear about new versions:** click **Watch** at the top of this page, then **Custom** > **Releases**.
 
@@ -79,9 +80,9 @@ To check the file, compare its SHA-256 with the one in the [release notes](https
 3. פותחים את Reel Autopilot משולחן העבודה, וממלאים שם צוות, שם, אימייל וסיסמה של 12 תווים לפחות. מי שמתקין ראשון פותח את הארגון ומזמין את הצוות.
 4. משאירים את החלון השחור הקטן פתוח בזמן העבודה. סגירה שלו עוצרת את התוכנה.
 
-אין סיסמה, או ששכחתם אותה? תפריט התחל, Reel Autopilot, ואז **Reset password (איפוס סיסמה)**.
+אין סיסמה, או ששכחתם אותה? **שכחתי סיסמה** במסך הכניסה, במחשב שעליו התוכנה מותקנת. (גם תפריט התחל, Reel Autopilot, ואז **Reset password** עובד.)
 
-לעדכון: מורידים את הגרסה החדשה ומתקינים מעל הקיימת. הנתונים נשמרים.
+עדכונים: מגרסה 0.6.4 התוכנה מתעדכנת לבד, בלי להתחיל מאפס. הנתונים, החשבונות המחוברים והסיסמאות נשמרים. בהגדרות, "עדכוני התוכנה": לבדוק עכשיו, לעדכן עכשיו, או לכבות התקנה לבד.
 
 עוד על התוכנה, בעברית: https://reel-autopilot-app.netlify.app
 
