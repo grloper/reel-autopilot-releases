@@ -9,6 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/grloper/reel-autopilot-releases/releases/latest"><img src="https://img.shields.io/github/v/release/grloper/reel-autopilot-releases?label=latest%20version&color=00463c&style=flat-square" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-00463c?style=flat-square" alt="Windows 10 and 11, 64-bit">
+  <img src="https://img.shields.io/badge/runs-on%20your%20computer-00463c?style=flat-square" alt="Runs on your computer">
+</p>
+
+<p align="center">
   Windows 10 and 11, 64-bit · Hebrew interface · Your data stays on your computer
 </p>
 
@@ -59,6 +65,12 @@ No password, or forgot it? Start menu > Reel Autopilot > **Reset password**.
 
 To check the file, compare its SHA-256 with the one in the [release notes](https://github.com/grloper/reel-autopilot-releases/releases/latest).
 
+## Update or remove
+
+- **Update:** download the newest installer and run it over the old one. Your data stays where it was, in `%LOCALAPPDATA%\ReelAutopilot`.
+- **Remove:** Start menu > Reel Autopilot > **Uninstall Reel Autopilot**. Your data and keys stay, so a later install picks up where you left off.
+- **Hear about new versions:** click **Watch** at the top of this page, then **Custom** > **Releases**.
+
 <details>
 <summary><b>התקנה בעברית</b></summary>
 
@@ -70,6 +82,8 @@ To check the file, compare its SHA-256 with the one in the [release notes](https
 4. משאירים את החלון השחור הקטן פתוח בזמן העבודה. סגירה שלו עוצרת את התוכנה.
 
 אין סיסמה, או ששכחתם אותה? תפריט התחל, Reel Autopilot, ואז **Reset password (איפוס סיסמה)**.
+
+לעדכון: מורידים את הגרסה החדשה ומתקינים מעל הקיימת. הנתונים נשמרים.
 
 עוד על התוכנה, בעברית: https://reel-autopilot-app.netlify.app
 
