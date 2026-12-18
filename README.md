@@ -18,7 +18,7 @@
 
 Reel Autopilot reads the videos, comments and audience of your accounts and tells a content team what to do next. One screen, every morning.
 
-| | |
+| The question | What you see |
 |---|---|
 | **What took off, and why** | Every video measured against its own account's normal, not a made-up number. What the best ones share: day, hour, opening. |
 | **Who your audience is** | New and returning people, the regulars who write almost half the comments, and the hours they are awake. |
