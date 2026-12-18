@@ -28,15 +28,15 @@ Reel Autopilot reads the videos, comments and audience of your accounts and tell
 | **Your own Claude** | Each teammate connects Claude Desktop in one click, no API key. Claude writes its analysis into the app, where the team sees it. |
 
 <p align="center">
-  <img src="assets/now.webp" alt="Home: what to do now" width="23%">
-  <img src="assets/viral.webp" alt="Virality: what took off and why" width="23%">
-  <img src="assets/audience.webp" alt="Audience: who they are and when they are awake" width="23%">
-  <img src="assets/comments.webp" alt="Comments: what people are saying" width="23%">
+  <img src="assets/phone-now.webp" alt="Home: what to do now" width="23%">
+  <img src="assets/phone-viral.webp" alt="Virality: what took off and why" width="23%">
+  <img src="assets/phone-audience.webp" alt="Audience: who they are and when they are awake" width="23%">
+  <img src="assets/phone-comments.webp" alt="Comments: what people are saying" width="23%">
 </p>
 <p align="center">
-  <img src="assets/replies.webp" alt="Suggested replies, approved before they go out" width="23%">
-  <img src="assets/ideas.webp" alt="Ideas for the next video, each with its reason" width="23%">
-  <img src="assets/claude.webp" alt="Claude Desktop connected, with its analysis on screen" width="23%">
+  <img src="assets/phone-replies.webp" alt="Suggested replies, approved before they go out" width="23%">
+  <img src="assets/phone-ideas.webp" alt="Ideas for the next video, each with its reason" width="23%">
+  <img src="assets/phone-claude.webp" alt="Claude Desktop connected, with its analysis on screen" width="23%">
 </p>
 <p align="center"><sub>Real screens of the app on a phone, with a sample organization and sample data.</sub></p>
 
